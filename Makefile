@@ -1,5 +1,5 @@
 .DEFAULT_GOAL := help
-RENOVATE_IMAGE := ghcr.io/renovatebot/renovate:44.257.9
+RENOVATE_IMAGE := ghcr.io/renovatebot/renovate:45.4.0
 
 .PHONY: help check grouping-test
 help: ## List available repository actions.
